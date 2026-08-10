@@ -17,11 +17,11 @@
 </p>
 
 ---
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ashutosh00710&bg_color=fffff0&color=708090&line=24292e&point=24292e&area=true&border_color=ff0000)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=imshakhawat&bg_color=fffff0&color=708090&line=24292e&point=24292e&area=true&border_color=ff0000)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ### About Me
 
-I'm a **Software Engineer II** at **Brain Station-23**, building AI-powered systems that sit at the intersection of large language models and production-grade .NET backends. My recent work spans agentic commerce platforms, RAG pipelines with hybrid vector search, LLMOps feedback loops, and large-scale codebase modernization.
+A gamer turned engineer, building AI-powered systems that sit at the intersection of large language models and production-grade .NET backends. My recent work spans agentic commerce platforms, RAG pipelines with hybrid vector search, LLMOps feedback loops, and large-scale codebase modernization.
 
 - 🤖 Currently architecting **agentic commerce platforms** and **multimodal AI chat agents**
 - 🧠 Built AI context-engineering layers for **1M+ line codebases**, cutting agent hallucinations dramatically
