@@ -14,14 +14,14 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=imshakhawat&label=Profile%20Views&color=brightgreen&style=flat-square" alt="profile views" />
-  <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FImShakhawat%2Fhit-counter&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false" /></a>
 </p>
 
 ---
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=imshakhawat&bg_color=fffff0&color=708090&line=24292e&point=24292e&area=true&border_color=ff0000)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ashutosh00710&bg_color=fffff0&color=708090&line=24292e&point=24292e&area=true&border_color=ff0000)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
 ### About Me
 
-A Gamer turned Coder, building AI-powered systems that sit at the intersection of large language models and production-grade .NET backends. My recent work spans agentic commerce platforms, RAG pipelines with hybrid vector search, LLMOps feedback loops, and large-scale codebase modernization.
+I'm a **Software Engineer II** at **Brain Station-23**, building AI-powered systems that sit at the intersection of large language models and production-grade .NET backends. My recent work spans agentic commerce platforms, RAG pipelines with hybrid vector search, LLMOps feedback loops, and large-scale codebase modernization.
 
 - 🤖 Currently architecting **agentic commerce platforms** and **multimodal AI chat agents**
 - 🧠 Built AI context-engineering layers for **1M+ line codebases**, cutting agent hallucinations dramatically
@@ -98,10 +98,6 @@ A Gamer turned Coder, building AI-powered systems that sit at the intersection o
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=imshakhawat&show_icons=true&theme=default&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imshakhawat&layout=compact&hide_border=true" height="165" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=imshakhawat&hide_border=true" />
